@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Heart Disease Prediction</title>
+
+<style>
+body{
+    text-align:center;
+    font-family: Arial;
+    background-image: url("https://images.unsplash.com/photo-1581594693702-fbdc51b2763b");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Transparent box */
+.container{
+    background: rgba(255,255,255,0.7);
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input{
+    width: 80%;
+    padding: 8px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkred;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>❤️ Heart Disease Prediction</h2>
+
+<form action="/predict" method="post">
+
+<input type="number" name="age" placeholder="Enter Age" required><br><br>
+
+<input type="number" name="cholesterol" placeholder="Cholesterol Level" required><br><br>
+
+<input type="number" name="bp" placeholder="Blood Pressure" required><br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

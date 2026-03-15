@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prediction Result</title>
+
+<style>
+body{
+    text-align:center;
+    font-family: Arial;
+    background-image: url("https://images.unsplash.com/photo-1579154204601-01588f351e67");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container{
+    background: rgba(255,255,255,0.8);
+    width: 400px;
+    margin: 120px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h2{
+    color: red;
+}
+
+img{
+    margin-top:20px;
+    width:300px;
+}
+
+a{
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>❤️ Prediction Result</h2>
+
+<h3>{{ prediction }}</h3>
+
+<!-- Graph from Flask -->
+<img src="{{ url_for('static', filename='graph.png') }}" alt="Prediction Graph">
+
+<br><br>
+
+<a href="/">🔙 Go Back</a>
+
+</div>
+
+</body>
+</html>
